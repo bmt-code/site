@@ -566,5 +566,33 @@
       "q": "Does the demo cost anything?",
       "a": "None. The demo is completely free and with no strings attached. You will see Zenith live and talk directly to a BMT specialist — with no sales pressure."
     }
+  },
+  "privacy": {
+    "title": "Privacy Policy | BMT",
+    "metaDescription": "BMT - Brazilian Medical Technologies Privacy Policy: how we handle personal data on our website, forms and WhatsApp and e-mail support.",
+    "heading": "Privacy Policy",
+    "updated": "Last updated: December 10, 2026",
+    "intro": "This policy explains how <strong>Brazilian Medical Technologies LTDA.</strong> (“BMT”), Brazilian company registration (CNPJ) 55.226.895/0001-79, headquartered in São Carlos - SP, Brazil, processes personal data collected on <a href=\"https://www.bmt-brazil.com\">www.bmt-brazil.com</a>, through our contact forms and in our WhatsApp and e-mail support, in accordance with the Brazilian General Data Protection Law (Law No. 13,709/2018 - LGPD) and other applicable laws.",
+    "s1h": "1. Data we collect",
+    "s1": "<li><strong>Website forms:</strong> name, city, clinic or hospital, phone number, e-mail and any information about your surgical routine you choose to share.</li><li><strong>WhatsApp and e-mail support:</strong> name and profile picture, phone number or e-mail address, and the content of messages and files exchanged with our team.</li><li><strong>Website browsing:</strong> technical and usage data (pages visited, device, browser, approximate location) collected through cookies, only according to the preferences you choose in the cookie banner.</li>",
+    "s2h": "2. How we use your data",
+    "s2": "<li>To answer your inquiries, schedule demonstrations and send proposals.</li><li>To provide technical support and follow up with customers.</li><li>To comply with legal, tax and regulatory obligations.</li><li>To measure and improve our website and campaigns, when you consent to analytics and marketing cookies.</li>",
+    "s2p": "We do not sell personal data.",
+    "s3h": "3. Legal bases",
+    "s3": "We process data based on your consent, the performance of a contract or of pre-contractual steps at your request, compliance with legal obligations, and BMT's legitimate interest in serving and communicating with professionals and clinics interested in its products, always respecting your rights.",
+    "s4h": "4. Sharing",
+    "s4p": "Data may be processed by providers that help us operate, solely for the purposes above:",
+    "s4": "<li>Meta Platforms (WhatsApp Business), for messaging;</li><li>Google (e-mail, storage and Google Analytics), Meta and LinkedIn (campaign measurement, with consent);</li><li>form processing services, management systems and the servers hosting our support platform;</li><li>public authorities, when required by law.</li>",
+    "s4p2": "Some of these providers may store data outside Brazil, with the safeguards required by the LGPD.",
+    "s5h": "5. How long we keep data",
+    "s5": "We keep data while there is a business relationship or interest in our products and, after that, for as long as necessary to comply with legal obligations or exercise rights. After this period, data is deleted or anonymized.",
+    "s6h": "6. Security",
+    "s6": "We adopt technical and organizational measures to protect data against unauthorized access, loss or alteration, including encrypted connections and access restricted to our team.",
+    "s7h": "7. Your rights",
+    "s7": "You may request at any time: confirmation of and access to your data; correction; anonymization, blocking or deletion; portability; information about sharing; and withdrawal of consent. To stop receiving WhatsApp messages, just ask us in the conversation.",
+    "s8h": "8. Contact",
+    "s8": "To exercise your rights or ask questions about this policy, write to <a href=\"mailto:contact@bmt-brazil.com\">contact@bmt-brazil.com</a>. You may also contact the Brazilian National Data Protection Authority (ANPD) or the data protection authority of your country.",
+    "s9h": "9. Changes",
+    "s9": "This policy may be updated. The current version will always be available on this page, with the date of the last update."
   }
 }

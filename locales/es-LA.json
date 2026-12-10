@@ -566,5 +566,33 @@
       "q": "¿La demostración tiene algún costo?",
       "a": "Ninguno. La demostración es completamente gratuita y sin compromiso. Verá el Zenith en vivo y hablará directamente con un especialista BMT — sin presión de venta."
     }
+  },
+  "privacy": {
+    "title": "Política de Privacidad | BMT",
+    "metaDescription": "Política de Privacidad de BMT - Brazilian Medical Technologies: cómo tratamos los datos personales en el sitio web, los formularios y la atención por WhatsApp y correo electrónico.",
+    "heading": "Política de Privacidad",
+    "updated": "Última actualización: 10 de diciembre de 2026",
+    "intro": "Esta política explica cómo <strong>Brazilian Medical Technologies LTDA.</strong> (“BMT”), registro empresarial brasileño (CNPJ) 55.226.895/0001-79, con sede en São Carlos - SP, Brasil, trata los datos personales recopilados en <a href=\"https://www.bmt-brazil.com\">www.bmt-brazil.com</a>, en los formularios de contacto y en la atención por WhatsApp y correo electrónico, conforme a la Ley General de Protección de Datos de Brasil (Ley nº 13.709/2018 - LGPD) y demás leyes aplicables.",
+    "s1h": "1. Qué datos recopilamos",
+    "s1": "<li><strong>Formularios del sitio:</strong> nombre, ciudad, clínica u hospital, teléfono, correo electrónico e información sobre su rutina quirúrgica que usted decida compartir.</li><li><strong>Atención por WhatsApp y correo electrónico:</strong> nombre y foto de perfil, número de teléfono o correo electrónico, y el contenido de los mensajes y archivos intercambiados con nuestro equipo.</li><li><strong>Navegación en el sitio:</strong> datos técnicos y de uso (páginas visitadas, dispositivo, navegador, ubicación aproximada) recopilados mediante cookies, solo según las preferencias que usted elija en el aviso de cookies.</li>",
+    "s2h": "2. Para qué usamos los datos",
+    "s2": "<li>Responder sus consultas, agendar demostraciones y enviar propuestas.</li><li>Brindar soporte técnico y acompañar a los clientes.</li><li>Cumplir obligaciones legales, fiscales y regulatorias.</li><li>Medir y mejorar el sitio y nuestras campañas, cuando usted consienta las cookies de análisis y marketing.</li>",
+    "s2p": "No vendemos datos personales.",
+    "s3h": "3. Bases legales",
+    "s3": "Tratamos los datos con base en su consentimiento, la ejecución de un contrato o de medidas precontractuales a su solicitud, el cumplimiento de obligaciones legales y el interés legítimo de BMT en atender y comunicarse con profesionales y clínicas interesados en sus productos, respetando siempre sus derechos.",
+    "s4h": "4. Compartición",
+    "s4p": "Los datos pueden ser tratados por proveedores que nos ayudan a operar, únicamente para las finalidades anteriores:",
+    "s4": "<li>Meta Platforms (WhatsApp Business), para el intercambio de mensajes;</li><li>Google (correo, almacenamiento y Google Analytics), Meta y LinkedIn (medición de campañas, con consentimiento);</li><li>servicios de recepción de formularios, sistemas de gestión y servidores que alojan nuestra plataforma de atención;</li><li>autoridades públicas, cuando lo exija la ley.</li>",
+    "s4p2": "Algunos de estos proveedores pueden almacenar datos fuera de Brasil, con las salvaguardas previstas en la LGPD.",
+    "s5h": "5. Por cuánto tiempo los conservamos",
+    "s5": "Conservamos los datos mientras exista una relación comercial o interés en nuestros productos y, después, durante el plazo necesario para cumplir obligaciones legales o ejercer derechos. Tras ese período, los datos se eliminan o anonimizan.",
+    "s6h": "6. Seguridad",
+    "s6": "Adoptamos medidas técnicas y administrativas para proteger los datos contra accesos no autorizados, pérdida o alteración, incluidas conexiones cifradas y acceso restringido a nuestro equipo.",
+    "s7h": "7. Sus derechos",
+    "s7": "Usted puede solicitar en cualquier momento: confirmación y acceso a sus datos; corrección; anonimización, bloqueo o eliminación; portabilidad; información sobre la compartición; y revocación del consentimiento. Para dejar de recibir mensajes por WhatsApp, basta con pedírnoslo en la misma conversación.",
+    "s8h": "8. Contacto",
+    "s8": "Para ejercer sus derechos o resolver dudas sobre esta política, escriba a <a href=\"mailto:contact@bmt-brazil.com\">contact@bmt-brazil.com</a>. También puede acudir a la Autoridad Nacional de Protección de Datos de Brasil (ANPD) o a la autoridad de protección de datos de su país.",
+    "s9h": "9. Cambios",
+    "s9": "Esta política puede actualizarse. La versión vigente estará siempre disponible en esta página, con la fecha de la última actualización."
   }
 }
